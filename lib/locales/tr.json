@@ -1,0 +1,353 @@
+{
+  "nav": {
+    "about": "Hakkımızda",
+    "development": "Proje Geliştirme",
+    "management": "Proje Yönetimi",
+    "agriculture": "Tarım",
+    "blog": "Blog",
+    "contact": "İletişim"
+  },
+  "common": {
+    "learnMore": "Daha Fazla Bilgi",
+    "contactUs": "İletişime Geçin",
+    "getStarted": "Başlayın",
+    "years": "yıl",
+    "experience": "deneyim",
+    "projects": "proje",
+    "investors": "yatırımcı"
+  },
+  "home": {
+    "hero": {
+      "title": "Budapeşte'nin En Değerli Gayrimenkul Yatırımları",
+      "subtitle": "2010'dan beri faaliyet gösteren Aszena Invest, ~30 yıllık ülke tecrübesi ile doğru lokasyonda seçilmiş projeler geliştiren yatırım şirketi.",
+      "cta": "Yatırım Fırsatlarını Keşfedin"
+    },
+    "features": {
+      "experience": {
+        "title": "30+ Yıllık Deneyim",
+        "description": "Macaristan pazarında derin bilgi birikimi"
+      },
+      "location": {
+        "title": "Stratejik Lokasyonlar",
+        "description": "Budapeşte'nin en değerli bölgelerinde projeler"
+      },
+      "expertise": {
+        "title": "Uzman Ekip",
+        "description": "Proje geliştirme ve yönetiminde profesyonel hizmet"
+      }
+    }
+  },
+  "about": {
+    "title": "Hakkımızda",
+    "subtitle": "Güvenilir Yatırım Ortağınız",
+    "description": "Aszena Invest, 2010'dan beri faaliyet gösteren; ~30 yıllık ülke tecrübesi ve sektörel bilgi birikimiyle, Budapeşte başta olmak üzere doğru lokasyonda seçilmiş projeler geliştiren yatırım şirketi.",
+    "mission": {
+      "title": "Misyonumuz",
+      "description": "Türkiye & Arap coğrafyası ve Macaristan iç ortaklıkları ile güvenilir, şeffaf ve karlı yatırım fırsatları sunmak."
+    },
+    "vision": {
+      "title": "Vizyonumuz",
+      "description": "Budapeşte gayrimenkul pazarında lider konumda, uluslararası yatırımcıların tercih ettiği güvenilir partner olmak."
+    },
+    "fullContent": {
+      "title": "Aszena Invest Hakkında",
+      "subtitle": "Budapeşte'de Güvenilir Yatırım Ortağınız",
+      "mainDescription": "Aszena Invest, Macaristan'ın başkenti Budapeşte merkezli, gayrimenkul yatırımı, proje geliştirme ve satın alma süreçlerinde uzmanlaşmış bir yatırım şirketidir.",
+      "experience": "Firma sahibi olarak 1996 yılından bu yana Macaristan'da edindiğimiz yaklaşık 30 yıllık ülke tecrübesi ve sektörel bilgi birikimi, iş modelimizin temelini oluşturmaktadır.",
+      "professionalHistory": "2010 yılından bu yana faaliyet gösteren Aszena Invest, 15 yıllık profesyonel geçmişi boyunca Macaristan'ın en prestijli bölgelerinde, doğru lokasyonlarda seçilmiş projeler geliştirmiştir. Şirketimiz, şehirdeki yatırım trendlerini ve pazar taleplerini titizlikle analiz ederek, yüksek potansiyele sahip mülkleri tespit eder, satın alma sürecini yönetir ve projeleri anahtar teslim şekilde hayata geçirir.",
+      "currentStatus": "Bugün Aszena Invest, Budapeşte başta olmak üzere Macaristan'ın önemli lokasyonlarında devam eden ve tamamlanmış projeleri ile iş ortaklarına ve potansiyel yatırımcılarına güvenilir, kazançlı ve sürdürülebilir fırsatlar sunmaktadır.",
+      "diversifiedActivities": "Aszena Invest, halihazırda turizm, gayrimenkul, konut ve tarım alanlarında yatırımları bulunan, çok yönlü faaliyet gösteren bir firma haline gelmiştir."
+    }
+  },
+  "agriculture": {
+    "title": "Tarım Yatırımları",
+    "subtitle": "Sürdürülebilir Tarım Yatırımları",
+    "description": "Macaristan'ın verimli topraklarında sürdürülebilir tarım yatırımları ile geleceğe yatırım yapın",
+    "hero": {
+      "title": "Tarım Yatırımları",
+      "subtitle": "Macaristan'ın verimli topraklarında sürdürülebilir tarım yatırımları ile geleceğe yatırım yapın"
+    },
+    "features": {
+      "technology": {
+        "title": "Modern Tarım Teknolojileri",
+        "description": "En son teknoloji ile donatılmış tarım arazileri ve ekipmanları ile verimlilik maksimize edilir."
+      },
+      "sustainability": {
+        "title": "Sürdürülebilir Üretim",
+        "description": "Çevre dostu tarım uygulamaları ile hem karlı hem de sürdürülebilir üretim modelleri."
+      },
+      "returns": {
+        "title": "Yüksek Getiri Potansiyeli",
+        "description": "AB pazarına yakınlık ve kaliteli toprak yapısı ile yüksek getiri sağlayan yatırım fırsatları."
+      }
+    },
+    "services": {
+      "title": "Tarım Hizmetlerimiz",
+      "items": [
+        "Tarım arazisi satın alma ve yönetimi",
+        "Modern tarım teknolojileri entegrasyonu",
+        "Sürdürülebilir tarım uygulamaları",
+        "Ürün çeşitlendirme ve pazar analizi",
+        "AB tarım destekleri ve hibeleri",
+        "Tarım ekipmanları ve altyapı yatırımları"
+      ]
+    },
+    "benefits": {
+      "title": "Tarım Yatırımlarının Avantajları",
+      "items": [
+        "AB pazarına yakınlık ve kolay erişim",
+        "Kaliteli toprak yapısı ve iklim koşulları",
+        "Devlet destekleri ve hibeler",
+        "Sürdürülebilir ve uzun vadeli getiri",
+        "Düşük risk profili",
+        "Çeşitlendirme fırsatı"
+      ]
+    }
+  },
+  "development": {
+    "title": "Proje Geliştirme",
+    "subtitle": "Off-Market Fırsatlar ve Nadir Lokasyonlar",
+    "description": "Proje geliştirmede 'off-market' ve nadir lokasyonları tespit etme, detaylı fizibilite ve izin/ilişki yönetimi konularında uzmanız.",
+    "approach": {
+      "title": "Yaklaşımımız",
+      "description": "Genelde doğrudan inşaat yapmaktan ziyade geliştirme ve yatırımcıya sunum yaklaşımı benimseriz."
+    },
+    "services": [
+      "Off-market lokasyon tespiti",
+      "Detaylı fizibilite analizi",
+      "İzin ve ilişki yönetimi",
+      "Yatırımcı sunumu ve ortaklık",
+      "Proje geliştirme danışmanlığı"
+    ],
+    "targetMarket": {
+      "title": "Hedef Pazarımız",
+      "description": "Türkiye & Arap coğrafyası ve Macaristan iç ortaklıkları"
+    },
+    "fullContent": {
+      "title": "Proje Geliştirme",
+      "subtitle": "Stratejik Yatırım Fırsatları",
+      "mainDescription": "Aszena Invest için proje geliştirme sürecinin en kritik adımı, doğru lokasyonda doğru fırsatı bulmaktır.",
+      "offMarketCapability": "Şirketimiz, çoğu zaman kamuya açık olmayan 'off-market' gayrimenkul fırsatlarını veya herkesin kolayca ulaşamayacağı nadir değerleri tespit etme kabiliyetiyle öne çıkar.",
+      "detailedProcess": "Belirlenen arsa veya mülk için detaylı fizibilite çalışmaları, tasarım süreçleri ve yerel otoritelerle ilişkilerin yönetilmesi gibi adımlar titizlikle yürütülür.",
+      "expertiseAreas": "İzin süreçlerinin hızlandırılması ve projeye özel avantaj sağlayabilecek ayrıcalıklı yatırım imkânlarının değerlendirilmesi, uzmanlık alanlarımız arasındadır.",
+      "businessModel": "Aszena Invest genellikle doğrudan inşaat faaliyetinde bulunmaz; bunun yerine, geliştirdiği projelerin satışını ve yatırımcıya sunumunu üstlenir. Projelerimiz, ağırlıklı olarak turizm, ticari, karma ve konut alanlarında konumlanır.",
+      "corePrinciple": "Temel yaklaşımımız 'doğru lokasyonu seçerek baştan kazanmak' ilkesine dayanır.",
+      "investmentTarget": "Bu nedenle, nadir özelliklere sahip ikonik yapılar veya sınırlı sayıdaki özel lokasyonlar öncelikli yatırım hedefimizdir.",
+      "targetMarket": "Hedef pazarımız, Türkiye ve Arap coğrafyasındaki yatırımcılar ile iş ortaklıkları olduğu kadar, Macaristan iç pazarındaki stratejik işbirliklerini de kapsar."
+    },
+    "services": {
+      "title": "Geliştirme Hizmetlerimiz",
+      "items": [
+        "Off-market fırsat tespiti",
+        "Lokasyon analizi ve seçimi",
+        "Fizibilite çalışmaları ve pazar araştırması",
+        "İzin ve ruhsat yönetimi",
+        "Tasarım ve planlama koordinasyonu",
+        "Yatırımcı sunumu ve ortaklık geliştirme",
+        "Proje yapılandırması ve finansal planlama"
+      ]
+    },
+    "process": {
+      "title": "Geliştirme Sürecimiz",
+      "steps": [
+        {
+          "title": "Pazar Araştırması",
+          "description": "Pazar trendleri ve yatırım fırsatlarının kapsamlı analizi"
+        },
+        {
+          "title": "Lokasyon Tespiti",
+          "description": "Off-market ve nadir yatırım lokasyonlarının bulunması"
+        },
+        {
+          "title": "Fizibilite Çalışması",
+          "description": "Detaylı finansal ve teknik fizibilite analizi"
+        },
+        {
+          "title": "İzin Yönetimi",
+          "description": "Yasal gereksinimlerin yönetimi ve gerekli izinlerin alınması"
+        },
+        {
+          "title": "Proje Geliştirme",
+          "description": "Stratejik geliştirme ve yatırımcı sunumu"
+        }
+      ]
+    }
+  },
+  "management": {
+    "title": "Proje Yönetimi",
+    "subtitle": "Bütçe, Zaman ve Kalite Optimizasyonu",
+    "description": "Proje yönetiminde doğru ortaklık/şirket kurgusu, finansal yapı ve vergi uygunluğu konularında kapsamlı hizmet sunuyoruz.",
+    "services": [
+      "Doğru ortaklık/şirket kurgusu",
+      "Finansal yapı ve vergi uygunluğu",
+      "Planlama-imar süreçleri",
+      "İzin-ruhsat takibi",
+      "Doğru mimar ve çözüm ortakları",
+      "Uygulama koordinasyonu",
+      "Bütçe-zaman-kalite optimizasyonu"
+    ],
+    "goal": {
+      "title": "Hedefimiz",
+      "description": "En yüksek yatırım değerini sağlamak"
+    },
+    "fullContent": {
+      "title": "Proje Yönetimi",
+      "subtitle": "Stratejik ve Operasyonel Mükemmellik",
+      "mainDescription": "Aszena Invest, uluslararası ortaklıklar ve yabancı sermaye iş birlikleri ile yürütülen projelerde, proje yönetimini hem stratejik hem de operasyonel bir sorumluluk alanı olarak görmektedir.",
+      "comprehensiveManagement": "Kendi adımıza satın aldığımız projelerde olduğu gibi, ortak girişimlerimizde de 'sıfırıncı günden' itibaren süreci eksiksiz şekilde yönetiriz.",
+      "processStart": "Proje yönetim sürecimiz, her projeye özel olarak doğru ortaklık ve şirket yapısının oluşturulması ile başlar. Bu aşamada:",
+      "initialSteps": [
+        "Projeye en uygun şirket kuruluş kurgusunun belirlenmesi",
+        "Finansal anlamda ortaklık yapısının netleştirilmesi",
+        "Uluslararası vergi mevzuatına uygun şirket modelinin tasarlanması"
+      ],
+      "afterStructure": "Bu temel yapının doğru şekilde kurulmasının ardından;",
+      "operationalSteps": [
+        "Planlama ve imar çalışmaları",
+        "İzin ve ruhsat süreçlerinin yönetimi",
+        "Doğru mimar ve profesyonel çözüm ortaklarının seçimi",
+        "Tüm uygulama süreçlerinin koordinasyonu"
+      ],
+      "standards": "Aszena Invest, her projede uluslararası standartlara uygun şekilde, uzman yerel ve küresel çözüm ortakları ile çalışarak; bütçe, zamanlama ve kalite kontrolünde maksimum verimlilik sağlamayı hedefler.",
+      "ultimateGoal": "Tüm bu süreçlerin nihai amacı, projeyi doğru kurgulanmış bir yapıyla, planlanan zamanda ve en yüksek yatırım değeriyle tamamlamaktır."
+    },
+    "services": {
+      "title": "Yönetim Hizmetlerimiz",
+      "items": [
+        "Ortaklık ve şirket yapısı tasarımı",
+        "Finansal planlama ve vergi optimizasyonu",
+        "Planlama ve imar süreç yönetimi",
+        "İzin ve ruhsat koordinasyonu",
+        "Mimar ve müteahhit seçimi",
+        "Uygulama denetimi ve koordinasyonu",
+        "Bütçe ve zaman çizelgesi yönetimi",
+        "Kalite kontrolü ve standart uyumluluğu"
+      ]
+    },
+    "process": {
+      "title": "Yönetim Sürecimiz",
+      "steps": [
+        {
+          "title": "Yapı Tasarımı",
+          "description": "Optimal ortaklık ve şirket yapılarının oluşturulması"
+        },
+        {
+          "title": "Finansal Planlama",
+          "description": "Kapsamlı finansal yapılandırma ve vergi optimizasyonu"
+        },
+        {
+          "title": "Yasal Uyumluluk",
+          "description": "Tüm izin ve ruhsat gereksinimlerinin yönetimi"
+        },
+        {
+          "title": "Uygulama",
+          "description": "İnşaat ve geliştirme faaliyetlerinin koordinasyonu"
+        },
+        {
+          "title": "Kalite Güvencesi",
+          "description": "En yüksek standartlar ve yatırım değerinin sağlanması"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Yatırım Fırsatları İçin Bizimle İletişime Geçin",
+    "form": {
+      "name": "Ad Soyad",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "message": "Mesajınız",
+      "submit": "Gönder",
+      "success": "Mesajınız başarıyla gönderildi!",
+      "error": "Bir hata oluştu. Lütfen tekrar deneyin."
+    },
+    "info": {
+      "address": "Budapeşte, Macaristan",
+      "email": "info@aszenainvest.com",
+      "phone": "+36 XX XXX XXXX"
+    }
+  },
+  "whatsapp": {
+    "message": "Merhaba! Gayrimenkul yatırım fırsatlarınızla ilgileniyorum.",
+    "tooltip": "WhatsApp'tan bize ulaşın"
+  },
+  "statistics": {
+    "title": "Başarılarımız Rakamlarla",
+    "subtitle": "Onlarca yıllık deneyim ve yüzlerce başarılı proje",
+    "totalProjects": "Toplam Proje",
+    "totalInvestors": "Toplam Yatırımcı",
+    "totalValue": "Toplam Değer"
+  },
+  "blog": {
+    "title": "Son Görüşler",
+    "subtitle": "Gayrimenkul pazarındaki son trendler ve yatırım fırsatları hakkında güncel kalın",
+    "readMore": "Devamını Oku",
+    "posts": [
+      {
+        "title": "Budapeşte Gayrimenkul Pazarı Trendleri 2024",
+        "excerpt": "Budapeşte gayrimenkul pazarındaki son trendleri ve yatırımcıların 2024'te ne beklemeleri gerektiğini keşfedin.",
+        "category": "Pazar Analizi",
+        "date": "15 Oca 2024"
+      },
+      {
+        "title": "V. Bölge'deki Yatırım Fırsatları",
+        "excerpt": "Budapeşte'nin prestijli V. Bölge'sindeki en umut verici yatırım fırsatlarını keşfedin.",
+        "category": "Yatırım",
+        "date": "10 Oca 2024"
+      },
+      {
+        "title": "Yabancı Yatırımcılar İçin Yasal Çerçeve",
+        "excerpt": "Macaristan gayrimenkulünde yabancı yatırımcılar için yasal gereksinimler ve faydaları anlama.",
+        "category": "Yasal",
+        "date": "5 Oca 2024"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Sık Sorulan Sorular",
+    "subtitle": "Yatırım hizmetlerimiz hakkında en yaygın soruların cevaplarını alın",
+    "questions": [
+      {
+        "question": "Hangi tür gayrimenkullere yatırım yapıyorsunuz?",
+        "answer": "Budapeşte genelinde, özellikle yüksek büyüme potansiyeli ve güçlü kiralama talebi olan bölgelerde konut ve ticari gayrimenkullere odaklanıyoruz."
+      },
+      {
+        "question": "Yatırım getirilerini nasıl sağlıyorsunuz?",
+        "answer": "Ekibimiz kapsamlı pazar araştırması, fizibilite çalışmaları ve risk değerlendirmeleri yapar. Ayrıca yerel yetkililerle güçlü ilişkiler sürdürür ve Macaristan gayrimenkul pazarında kapsamlı deneyime sahibiz."
+      },
+      {
+        "question": "Minimum yatırım tutarı nedir?",
+        "answer": "Yatırım tutarları projeye göre değişir. €100,000'dan milyonlarca euro yatırımlara kadar fırsatlar sunuyoruz. Spesifik yatırım hedeflerinizi tartışmak için bizimle iletişime geçin."
+      },
+      {
+        "question": "Gayrimenkul yönetim hizmetleri sunuyor musunuz?",
+        "answer": "Evet, kiracı taraması, kira toplama, bakım koordinasyonu ve yatırımınızdan optimal getiri sağlamak için finansal raporlama dahil kapsamlı gayrimenkul yönetim hizmetleri sunuyoruz."
+      }
+    ]
+  },
+  "developmentSummary": {
+    "title": "Proje Geliştirme Mükemmelliği",
+    "subtitle": "Gayrimenkul geliştirmede stratejik yaklaşım",
+    "description": "Off-market fırsatları ve nadir lokasyonları tespit etme, detaylı fizibilite çalışmaları yapma ve geliştirme süreci boyunca izin ve ilişki yönetimi konularında uzmanız.",
+    "cta": "Geliştirme Hakkında Daha Fazla Bilgi",
+    "features": [
+      "Off-market lokasyon tespiti",
+      "Detaylı fizibilite analizi",
+      "İzin ve ilişki yönetimi",
+      "Yatırımcı sunumu ve ortaklık"
+    ]
+  },
+  "managementSummary": {
+    "title": "Profesyonel Proje Yönetimi",
+    "subtitle": "Kapsamlı yönetim çözümleri",
+    "description": "Optimal sonuçlar sağlamak için finansal yapılandırma, vergi uyumluluğu, planlama süreçleri ve uygulama koordinasyonu dahil uçtan uca proje yönetim hizmetleri sunuyoruz.",
+    "cta": "Yönetim Hakkında Daha Fazla Bilgi",
+    "features": [
+      "Finansal yapı ve vergi uyumluluğu",
+      "Planlama ve imar süreçleri",
+      "Uygulama koordinasyonu",
+      "Bütçe-zaman-kalite optimizasyonu"
+    ]
+  }
+}

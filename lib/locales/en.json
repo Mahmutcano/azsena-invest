@@ -1,0 +1,353 @@
+{
+  "nav": {
+    "about": "About",
+    "development": "Development",
+    "management": "Management",
+    "agriculture": "Agriculture",
+    "blog": "Blog",
+    "contact": "Contact"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "contactUs": "Contact Us",
+    "getStarted": "Get Started",
+    "years": "years",
+    "experience": "experience",
+    "projects": "projects",
+    "investors": "investors"
+  },
+  "home": {
+    "hero": {
+      "title": "Budapest's Most Valuable Real Estate Investments",
+      "subtitle": "Operating since 2010, Aszena Invest is an investment company that develops carefully selected projects in prime locations, primarily in Budapest, with ~30 years of country experience.",
+      "cta": "Explore Investment Opportunities"
+    },
+    "features": {
+      "experience": {
+        "title": "30+ Years Experience",
+        "description": "Deep knowledge and expertise in the Hungarian market"
+      },
+      "location": {
+        "title": "Strategic Locations",
+        "description": "Projects in Budapest's most valuable districts"
+      },
+      "expertise": {
+        "title": "Expert Team",
+        "description": "Professional service in project development and management"
+      }
+    }
+  },
+  "about": {
+    "title": "About",
+    "subtitle": "Your Trusted Investment Partner",
+    "description": "Aszena Invest is an investment company operating since 2010, developing carefully selected projects primarily in Budapest with ~30 years of country experience and sector knowledge.",
+    "mission": {
+      "title": "Our Mission",
+      "description": "To provide reliable, transparent and profitable investment opportunities through partnerships with Turkey & Arab region and Hungarian domestic partnerships."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "description": "To be the leading and trusted partner preferred by international investors in the Budapest real estate market."
+    },
+    "fullContent": {
+      "title": "About Aszena Invest",
+      "subtitle": "Your Trusted Investment Partner in Budapest",
+      "mainDescription": "Aszena Invest is an investment company based in Budapest, Hungary's capital, specializing in real estate investment, project development, and acquisition processes.",
+      "experience": "As the company owner, our approximately 30 years of country experience and sector knowledge gained in Hungary since 1996 form the foundation of our business model.",
+      "professionalHistory": "Operating since 2010, Aszena Invest has developed carefully selected projects in the most prestigious regions of Hungary, in prime locations, throughout its 15-year professional history. Our company meticulously analyzes investment trends and market demands in the city, identifies high-potential properties, manages the acquisition process, and delivers projects turnkey.",
+      "currentStatus": "Today, Aszena Invest offers reliable, profitable, and sustainable opportunities to business partners and potential investors with ongoing and completed projects in important locations across Hungary, primarily in Budapest.",
+      "diversifiedActivities": "Aszena Invest has become a diversified company with investments in tourism, real estate, residential, and agriculture sectors."
+    }
+  },
+  "agriculture": {
+    "title": "Agricultural Investments",
+    "subtitle": "Sustainable Agricultural Investments",
+    "description": "Invest in the future with sustainable agricultural investments in Hungary's fertile lands",
+    "hero": {
+      "title": "Agricultural Investments",
+      "subtitle": "Invest in the future with sustainable agricultural investments in Hungary's fertile lands"
+    },
+    "features": {
+      "technology": {
+        "title": "Modern Agricultural Technologies",
+        "description": "Productivity is maximized with agricultural lands and equipment equipped with the latest technology."
+      },
+      "sustainability": {
+        "title": "Sustainable Production",
+        "description": "Both profitable and sustainable production models with environmentally friendly agricultural practices."
+      },
+      "returns": {
+        "title": "High Return Potential",
+        "description": "Investment opportunities that provide high returns through proximity to the EU market and quality soil structure."
+      }
+    },
+    "services": {
+      "title": "Our Agricultural Services",
+      "items": [
+        "Agricultural land acquisition and management",
+        "Modern agricultural technology integration",
+        "Sustainable agricultural practices",
+        "Product diversification and market analysis",
+        "EU agricultural subsidies and grants",
+        "Agricultural equipment and infrastructure investments"
+      ]
+    },
+    "benefits": {
+      "title": "Benefits of Agricultural Investments",
+      "items": [
+        "Proximity to EU market and easy access",
+        "Quality soil structure and climate conditions",
+        "Government support and grants",
+        "Sustainable and long-term returns",
+        "Low risk profile",
+        "Diversification opportunity"
+      ]
+    }
+  },
+  "development": {
+    "title": "Project Development",
+    "subtitle": "Off-Market Opportunities and Rare Locations",
+    "description": "We specialize in identifying 'off-market' and rare locations, detailed feasibility studies, and permit/relationship management in project development.",
+    "approach": {
+      "title": "Our Approach",
+      "description": "We generally adopt a development and investor presentation approach rather than direct construction."
+    },
+    "services": [
+      "Off-market location identification",
+      "Detailed feasibility analysis",
+      "Permit and relationship management",
+      "Investor presentation and partnership",
+      "Project development consulting"
+    ],
+    "targetMarket": {
+      "title": "Our Target Market",
+      "description": "Turkey & Arab region and Hungarian domestic partnerships"
+    },
+    "fullContent": {
+      "title": "Project Development",
+      "subtitle": "Strategic Investment Opportunities",
+      "mainDescription": "For Aszena Invest, the most critical step in the project development process is finding the right opportunity in the right location.",
+      "offMarketCapability": "Our company stands out with its ability to identify 'off-market' real estate opportunities that are often not publicly available, or rare values that not everyone can easily access.",
+      "detailedProcess": "Steps such as detailed feasibility studies, design processes, and relationship management with local authorities are meticulously carried out for the identified land or property.",
+      "expertiseAreas": "Accelerating permit processes and evaluating privileged investment opportunities that can provide project-specific advantages are among our areas of expertise.",
+      "businessModel": "Aszena Invest generally does not engage in direct construction activities; instead, it undertakes the sale and presentation to investors of the projects it develops. Our projects are primarily located in tourism, commercial, mixed-use, and residential areas.",
+      "corePrinciple": "Our fundamental approach is based on the principle of 'winning from the start by choosing the right location'.",
+      "investmentTarget": "Therefore, iconic structures with rare features or limited special locations are our priority investment targets.",
+      "targetMarket": "Our target market includes business partnerships with investors from Turkey and the Arab region, as well as strategic collaborations in the Hungarian domestic market."
+    },
+    "services": {
+      "title": "Our Development Services",
+      "items": [
+        "Off-market opportunity identification",
+        "Location analysis and selection",
+        "Feasibility studies and market research",
+        "Permit and licensing management",
+        "Design and planning coordination",
+        "Investor presentation and partnership development",
+        "Project structuring and financial planning"
+      ]
+    },
+    "process": {
+      "title": "Our Development Process",
+      "steps": [
+        {
+          "title": "Market Research",
+          "description": "Comprehensive analysis of market trends and investment opportunities"
+        },
+        {
+          "title": "Location Identification",
+          "description": "Finding off-market and rare investment locations"
+        },
+        {
+          "title": "Feasibility Study",
+          "description": "Detailed financial and technical feasibility analysis"
+        },
+        {
+          "title": "Permit Management",
+          "description": "Navigating regulatory requirements and obtaining necessary permits"
+        },
+        {
+          "title": "Project Development",
+          "description": "Strategic development and investor presentation"
+        }
+      ]
+    }
+  },
+  "management": {
+    "title": "Project Management",
+    "subtitle": "Budget, Time and Quality Optimization",
+    "description": "We provide comprehensive services in project management including proper partnership/company structure, financial structure and tax compliance.",
+    "services": [
+      "Proper partnership/company structure",
+      "Financial structure and tax compliance",
+      "Planning and zoning processes",
+      "Permit and license tracking",
+      "Right architects and solution partners",
+      "Implementation coordination",
+      "Budget-time-quality optimization"
+    ],
+    "goal": {
+      "title": "Our Goal",
+      "description": "To ensure the highest investment value"
+    },
+    "fullContent": {
+      "title": "Project Management",
+      "subtitle": "Strategic and Operational Excellence",
+      "mainDescription": "Aszena Invest views project management as both a strategic and operational responsibility area in projects carried out with international partnerships and foreign capital collaborations.",
+      "comprehensiveManagement": "As in projects we purchase on our own behalf, we manage the process completely from 'day zero' in our joint ventures as well.",
+      "processStart": "Our project management process begins with the creation of the right partnership and company structure specific to each project. At this stage:",
+      "initialSteps": [
+        "Determining the most suitable company establishment structure for the project",
+        "Clarifying the partnership structure in financial terms",
+        "Designing a company model compliant with international tax legislation"
+      ],
+      "afterStructure": "After the correct establishment of this fundamental structure;",
+      "operationalSteps": [
+        "Planning and zoning works",
+        "Management of permit and licensing processes",
+        "Selection of the right architect and professional solution partners",
+        "Coordination of all implementation processes"
+      ],
+      "standards": "Aszena Invest aims to achieve maximum efficiency in budget, timing, and quality control by working with expert local and global solution partners in compliance with international standards in every project.",
+      "ultimateGoal": "The ultimate goal of all these processes is to complete the project with a properly structured framework, within the planned time, and with the highest investment value."
+    },
+    "services": {
+      "title": "Our Management Services",
+      "items": [
+        "Partnership and company structure design",
+        "Financial planning and tax optimization",
+        "Planning and zoning process management",
+        "Permit and licensing coordination",
+        "Architect and contractor selection",
+        "Implementation supervision and coordination",
+        "Budget and timeline management",
+        "Quality control and standards compliance"
+      ]
+    },
+    "process": {
+      "title": "Our Management Process",
+      "steps": [
+        {
+          "title": "Structure Design",
+          "description": "Creating optimal partnership and company structures"
+        },
+        {
+          "title": "Financial Planning",
+          "description": "Comprehensive financial structuring and tax optimization"
+        },
+        {
+          "title": "Regulatory Compliance",
+          "description": "Managing all permit and licensing requirements"
+        },
+        {
+          "title": "Implementation",
+          "description": "Coordinating construction and development activities"
+        },
+        {
+          "title": "Quality Assurance",
+          "description": "Ensuring highest standards and investment value"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Get in Touch for Investment Opportunities",
+    "form": {
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Your Message",
+      "submit": "Send",
+      "success": "Your message has been sent successfully!",
+      "error": "An error occurred. Please try again."
+    },
+    "info": {
+      "address": "Budapest, Hungary",
+      "email": "info@aszenainvest.com",
+      "phone": "+36 XX XXX XXXX"
+    }
+  },
+  "whatsapp": {
+    "message": "Hello! I'm interested in your real estate investment opportunities.",
+    "tooltip": "Contact us on WhatsApp"
+  },
+  "statistics": {
+    "title": "Our Success in Numbers",
+    "subtitle": "Decades of experience and hundreds of successful projects",
+    "totalProjects": "Total Projects",
+    "totalInvestors": "Total Investors",
+    "totalValue": "Total Value"
+  },
+  "blog": {
+    "title": "Latest Insights",
+    "subtitle": "Stay updated with the latest real estate market trends and investment opportunities",
+    "readMore": "Read More",
+    "posts": [
+      {
+        "title": "Budapest Real Estate Market Trends 2024",
+        "excerpt": "Discover the latest trends in Budapest's real estate market and what investors should expect in 2024.",
+        "category": "Market Analysis",
+        "date": "Jan 15, 2024"
+      },
+      {
+        "title": "Investment Opportunities in District V",
+        "excerpt": "Explore the most promising investment opportunities in Budapest's prestigious District V area.",
+        "category": "Investment",
+        "date": "Jan 10, 2024"
+      },
+      {
+        "title": "Legal Framework for Foreign Investors",
+        "excerpt": "Understanding the legal requirements and benefits for foreign investors in Hungarian real estate.",
+        "category": "Legal",
+        "date": "Jan 5, 2024"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Get answers to the most common questions about our investment services",
+    "questions": [
+      {
+        "question": "What types of properties do you invest in?",
+        "answer": "We focus on residential and commercial properties in prime locations throughout Budapest, with particular emphasis on districts with high growth potential and strong rental demand."
+      },
+      {
+        "question": "How do you ensure investment returns?",
+        "answer": "Our team conducts thorough market research, feasibility studies, and risk assessments. We also maintain strong relationships with local authorities and have extensive experience in the Hungarian real estate market."
+      },
+      {
+        "question": "What is the minimum investment amount?",
+        "answer": "Investment amounts vary depending on the project. We offer opportunities ranging from €100,000 to multi-million euro investments. Contact us to discuss your specific investment goals."
+      },
+      {
+        "question": "Do you provide property management services?",
+        "answer": "Yes, we offer comprehensive property management services including tenant screening, rent collection, maintenance coordination, and financial reporting to ensure optimal returns on your investment."
+      }
+    ]
+  },
+  "developmentSummary": {
+    "title": "Project Development Excellence",
+    "subtitle": "Strategic approach to real estate development",
+    "description": "We specialize in identifying off-market opportunities and rare locations, conducting detailed feasibility studies, and managing permits and relationships throughout the development process.",
+    "cta": "Learn More About Development",
+    "features": [
+      "Off-market location identification",
+      "Detailed feasibility analysis",
+      "Permit and relationship management",
+      "Investor presentation and partnership"
+    ]
+  },
+  "managementSummary": {
+    "title": "Professional Project Management",
+    "subtitle": "Comprehensive management solutions",
+    "description": "We provide end-to-end project management services including financial structuring, tax compliance, planning processes, and implementation coordination to ensure optimal results.",
+    "cta": "Learn More About Management",
+    "features": [
+      "Financial structure and tax compliance",
+      "Planning and zoning processes",
+      "Implementation coordination",
+      "Budget-time-quality optimization"
+    ]
+  }
+}

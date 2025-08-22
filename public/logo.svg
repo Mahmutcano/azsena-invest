@@ -1,0 +1,20 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Four-quadrant graphic element -->
+  <g transform="translate(15, 10)">
+    <!-- Top-left quadrant -->
+    <path d="M0 0 L16 0 Q20 0 20 4 L20 16 Q20 20 16 20 L0 20 Q-4 20 -4 16 L-4 4 Q-4 0 0 0" fill="#0066cc"/>
+    
+    <!-- Top-right quadrant -->
+    <path d="M20 0 L36 0 Q40 0 40 4 L40 16 Q40 20 36 20 L20 20 Q16 20 16 16 L16 4 Q16 0 20 0" fill="#0066cc"/>
+    
+    <!-- Bottom-left quadrant -->
+    <path d="M0 20 L16 20 Q20 20 20 24 L20 36 Q20 40 16 40 L0 40 Q-4 40 -4 36 L-4 24 Q-4 20 0 20" fill="#0066cc"/>
+    
+    <!-- Bottom-right quadrant -->
+    <path d="M20 20 L36 20 Q40 20 40 24 L40 36 Q40 40 36 40 L20 40 Q16 40 16 36 L16 24 Q16 20 20 20" fill="#0066cc"/>
+  </g>
+  
+  <!-- Text: ASZENA INVEST -->
+  <text x="70" y="18" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#0066cc" text-transform="uppercase" letter-spacing="0.3">ASZENA</text>
+  <text x="70" y="32" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#0066cc" text-transform="uppercase" letter-spacing="0.3">INVEST</text>
+</svg>

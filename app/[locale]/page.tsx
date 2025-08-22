@@ -1,0 +1,20 @@
+import { Navigation } from "@/components/navigation"
+import { HeroSection } from "@/components/hero-section"
+import { FeaturesSection } from "@/components/features-section"
+import { Footer } from "@/components/footer"
+import { locales } from "@/lib/i18n"
+
+export function generateStaticParams() {
+  return locales.map((locale) => ({ locale }))
+}
+
+export default function LocalizedHomePage() {
+  return (
+    <main className="min-h-screen">
+      <Navigation />
+      <HeroSection />
+      <FeaturesSection />
+      <Footer />
+    </main>
+  )
+}
